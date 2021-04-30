@@ -32,3 +32,6 @@ https://medium.com/swlh/quick-and-simple-how-to-setup-jenkins-distributed-master
 https://medium.com/@kasunprageethdissanayake/jenkins-how-to-create-users-manage-assign-roles-part-2-ee45013eea5b
 
 https://medium.com/swlh/parallel-build-with-jenkins-pipeline-c0d5142a2d64
+
+https://medium.com/@andreamarinaro/how-to-build-a-basic-2-nodes-jenkins-architecture-on-aws-cb5c36a7d8d7
+

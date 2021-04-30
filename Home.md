@@ -35,3 +35,4 @@ https://medium.com/swlh/parallel-build-with-jenkins-pipeline-c0d5142a2d64
 
 https://medium.com/@andreamarinaro/how-to-build-a-basic-2-nodes-jenkins-architecture-on-aws-cb5c36a7d8d7
 
+https://medium.com/swlh/web-server-with-live-rolling-updates-using-dynamic-jenkins-slave-node-and-kubernetes-28b13b04731e
